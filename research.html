@@ -106,9 +106,18 @@
             </ul>
         </section> -->
     </main>
+    <!--
     <footer>
         <p>&copy; 2026 Dr. Anisha Kashyap</p>
     </footer>
+    -->
+    <footer>
+        <p>&copy; <span id="current-year"></span> Dr. Anisha Kashyap</p>
+    </footer>
+
+    <script>
+        document.getElementById("current-year").textContent = new Date().getFullYear();
+    </script>
 </body>
 </html>
 
