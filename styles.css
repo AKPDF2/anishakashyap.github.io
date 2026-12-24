@@ -141,7 +141,8 @@ header {
             rgba(5, 15, 35, 0.45),
             rgba(5, 15, 35, 0.55)
         ),
-        url("assets/img/research-background.png");
+        /*url("assets/img/research-background.png");*/
+        url("research-background.png");
 
     background-size: cover;
     background-position: center;
