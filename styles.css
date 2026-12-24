@@ -126,7 +126,7 @@ header {
     background-position: center;
     background-repeat: no-repeat;
 
-    min-height: 300px;
+    min-height: 25px;
 /*     display: flex; */
 
     color: white;
