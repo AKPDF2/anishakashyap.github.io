@@ -127,7 +127,7 @@ header {
     background-repeat: no-repeat;
 
     min-height: 550px;
-    display: flex;
+/*     display: flex; */
 
     color: white;
     padding: 80px 20px;
