@@ -139,7 +139,7 @@ header {
    Research Description with Image
 ================================= */
 
-.research-item {
+/*.research-item {
     display: grid;
     grid-template-columns: 1.2fr 1fr;
     gap: 30px;
@@ -179,11 +179,11 @@ header {
     font-style: italic;
     margin-top: 10px;
     line-height: 1.5;
-}
+}*/
 
 /* Responsive layout for mobile devices */
 
-@media (max-width: 768px) {
+/*@media (max-width: 768px) {
 
     .research-item {
         grid-template-columns: 1fr;
@@ -193,5 +193,77 @@ header {
         margin-top: 15px;
     }
 
+}*/
+
+
+/* =================================
+ *  Research Description with Alternating Images
+ = *================================ */
+
+.research-item {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 25px 0 40px 0;
+}
+
+.research-image {
+    flex: 2;
+    min-width: 0;
+    text-align: center;
+}
+
+.research-description {
+    flex: 3;
+    min-width: 0;
+    text-align: justify;
+}
+
+.research-image img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.research-description h4 {
+    color: #164b70;
+    font-size: 21px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.research-description p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Image LEFT, description RIGHT */
+.image-left {
+    flex-direction: row;
+}
+
+/* Description LEFT, image RIGHT */
+.image-right {
+    flex-direction: row;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+
+    .research-item {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .research-image,
+    .research-description {
+        width: 100%;
+    }
+
+    .research-image img {
+        max-width: 100%;
+    }
 }
 
