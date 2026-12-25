@@ -200,11 +200,16 @@ header {
  *  Research Description with Alternating Images
  = *================================ */
 
-.research-item {
+/*.research-item {
     display: flex;
     align-items: center;
     gap: 30px;
     margin: 25px 0 40px 0;
+}*/
+.research-item {
+    display: flex;
+    align-items: center;
+    gap: 30px;
 }
 
 /*.research-image {
@@ -231,7 +236,7 @@ header {
     text-align: justify;
 }*/
 
-.research-image {
+/*.research-image {
     flex: 0 0 60%;
     min-width: 0;
     text-align: center;
@@ -239,6 +244,17 @@ header {
 
 .research-description {
     flex: 0 0 40%;
+    min-width: 0;
+    text-align: justify;
+}*/
+.research-image {
+    flex: 6 1 0;
+    min-width: 0;
+    text-align: center;
+}
+
+.research-description {
+    flex: 4 1 0;
     min-width: 0;
     text-align: justify;
 }
@@ -257,15 +273,20 @@ header {
     border-radius: 10px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }*/
-.research-image img {
+/*.research-image img {
     display: block;
     width: 100%;
     max-width: none;
     height: auto;
     border-radius: 10px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}*/
+.research-image img {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: auto;
 }
-
 
 .research-description h4 {
     color: #164b70;
