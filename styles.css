@@ -220,13 +220,13 @@ header {
 }*/
 
 .research-image {
-    flex: 3;
+    flex: 4;
     min-width: 0;
     text-align: center;
 }
 
 .research-description {
-    flex: 2;
+    flex: 1;
     min-width: 0;
     text-align: justify;
 }
@@ -239,7 +239,7 @@ header {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }*/
 .research-image img {
-    width: 100%;
+    width: 150%;
     max-width: 500px;
     height: auto;
     border-radius: 10px;
