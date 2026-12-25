@@ -207,7 +207,7 @@ header {
     margin: 25px 0 40px 0;
 }
 
-.research-image {
+/*.research-image {
     flex: 2;
     min-width: 0;
     text-align: center;
@@ -217,15 +217,35 @@ header {
     flex: 3;
     min-width: 0;
     text-align: justify;
+}*/
+
+.research-image {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
 }
 
-.research-image img {
+.research-description {
+    flex: 1;
+    min-width: 0;
+    text-align: justify;
+}
+
+/*.research-image img {
     width: 100%;
     max-width: 450px;
     height: auto;
     border-radius: 10px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}*/
+.research-image img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
+
 
 .research-description h4 {
     color: #164b70;
