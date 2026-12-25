@@ -219,7 +219,7 @@ header {
     text-align: justify;
 }*/
 
-.research-image {
+/*.research-image {
     flex: 3;
     min-width: 0;
     text-align: center;
@@ -227,6 +227,18 @@ header {
 
 .research-description {
     flex: 2;
+    min-width: 0;
+    text-align: justify;
+}*/
+
+.research-image {
+    flex: 0 0 60%;
+    min-width: 0;
+    text-align: center;
+}
+
+.research-description {
+    flex: 0 0 40%;
     min-width: 0;
     text-align: justify;
 }
@@ -238,9 +250,17 @@ header {
     border-radius: 10px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }*/
-.research-image img {
+.r/*esearch-image img {
     width: 100%;
     max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}*/
+.research-image img {
+    display: block;
+    width: 100%;
+    max-width: none;
     height: auto;
     border-radius: 10px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
