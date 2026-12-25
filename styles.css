@@ -196,45 +196,56 @@ header {
 }*/
 
 /* =================================
- *  Research Description with Alternating Images
+ *  Research Projects: Alternating Image Layout
  = *================================ */
 
 .research-item {
-    display: flex;
-    align-items: center;
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
     gap: 30px;
+    align-items: center;
     width: 100%;
-    box-sizing: border-box;
-    margin: 25px 0 40px 0;
+    margin: 25px 0 40px;
 }
 
-/* Image column: 60% */
-.research-image {
-    flex: 6 1 0%;
+/* Image on LEFT: 60% image, 40% description */
+.research-item.image-left {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+}
+
+/* Image on RIGHT: 40% description, 60% image */
+.research-item.image-right {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+}
+
+/* Both columns */
+.research-image,
+.research-description {
     min-width: 0;
+    width: 100%;
     box-sizing: border-box;
+}
+
+/* Image */
+.research-image {
     text-align: center;
 }
 
-/* Description column: 40% */
-.research-description {
-    flex: 4 1 0%;
-    min-width: 0;
-    box-sizing: border-box;
-    text-align: justify;
-}
-
-/* Image properties */
 .research-image img {
     display: block;
     width: 100%;
     max-width: 100%;
     height: auto;
+    object-fit: contain;
     border-radius: 10px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
-/* Heading */
+/* Description */
+.research-description {
+    text-align: justify;
+}
+
 .research-description h4 {
     color: #164b70;
     font-size: 21px;
@@ -242,39 +253,21 @@ header {
     margin-bottom: 15px;
 }
 
-/* Paragraph */
 .research-description p {
     font-size: 16px;
     line-height: 1.8;
 }
 
-/* Image LEFT, description RIGHT */
-.image-left {
-    flex-direction: row;
-}
-
-/* Description LEFT, image RIGHT */
-.image-right {
-    flex-direction: row;
-}
-
-/* Responsive layout for mobile */
+/* Mobile layout */
 @media (max-width: 768px) {
-
-    .research-item {
-        flex-direction: column;
+    .research-item,
+    .research-item.image-left,
+    .research-item.image-right {
+        grid-template-columns: minmax(0, 1fr);
         gap: 20px;
-    }
-
-    .research-image,
-    .research-description {
-        flex: 1 1 100%;
-        width: 100%;
     }
 
     .research-image img {
         width: 100%;
-        max-width: 100%;
     }
 }
-
