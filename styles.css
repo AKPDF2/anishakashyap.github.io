@@ -195,99 +195,46 @@ header {
 
 }*/
 
-
 /* =================================
  *  Research Description with Alternating Images
  = *================================ */
 
-/*.research-item {
-    display: flex;
-    align-items: center;
-    gap: 30px;
-    margin: 25px 0 40px 0;
-}*/
 .research-item {
     display: flex;
     align-items: center;
     gap: 30px;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 25px 0 40px 0;
 }
 
-/*.research-image {
-    flex: 2;
-    min-width: 0;
-    text-align: center;
-}
-
-.research-description {
-    flex: 3;
-    min-width: 0;
-    text-align: justify;
-}*/
-
-/*.research-image {
-    flex: 3;
-    min-width: 0;
-    text-align: center;
-}
-
-.research-description {
-    flex: 2;
-    min-width: 0;
-    text-align: justify;
-}*/
-
-/*.research-image {
-    flex: 0 0 60%;
-    min-width: 0;
-    text-align: center;
-}
-
-.research-description {
-    flex: 0 0 40%;
-    min-width: 0;
-    text-align: justify;
-}*/
+/* Image column: 60% */
 .research-image {
-    flex: 6 1 0;
+    flex: 6 1 0%;
     min-width: 0;
+    box-sizing: border-box;
     text-align: center;
 }
 
+/* Description column: 40% */
 .research-description {
-    flex: 4 1 0;
+    flex: 4 1 0%;
     min-width: 0;
+    box-sizing: border-box;
     text-align: justify;
 }
 
-/*.research-image img {
-    width: 100%;
-    max-width: 450px;
-    height: auto;
-    border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-}*/
-.r/*esearch-image img {
-    width: 100%;
-    max-width: 500px;
-    height: auto;
-    border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-}*/
-/*.research-image img {
-    display: block;
-    width: 100%;
-    max-width: none;
-    height: auto;
-    border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-}*/
+/* Image properties */
 .research-image img {
     display: block;
     width: 100%;
-    max-width: none;
+    max-width: 100%;
     height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
+/* Heading */
 .research-description h4 {
     color: #164b70;
     font-size: 21px;
@@ -295,6 +242,7 @@ header {
     margin-bottom: 15px;
 }
 
+/* Paragraph */
 .research-description p {
     font-size: 16px;
     line-height: 1.8;
@@ -310,7 +258,7 @@ header {
     flex-direction: row;
 }
 
-/* Responsive layout */
+/* Responsive layout for mobile */
 @media (max-width: 768px) {
 
     .research-item {
@@ -320,10 +268,12 @@ header {
 
     .research-image,
     .research-description {
+        flex: 1 1 100%;
         width: 100%;
     }
 
     .research-image img {
+        width: 100%;
         max-width: 100%;
     }
 }
