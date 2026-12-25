@@ -220,13 +220,13 @@ header {
 }*/
 
 .research-image {
-    flex: 1;
+    flex: 3;
     min-width: 0;
     text-align: center;
 }
 
 .research-description {
-    flex: 1;
+    flex: 2;
     min-width: 0;
     text-align: justify;
 }
